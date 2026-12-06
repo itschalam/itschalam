@@ -1,6 +1,4 @@
-python
 from pyspark.sql import SparkSession
-
 spark = SparkSession.builder \
     .appName("VSCodeTest") \
     .master("local[*]") \
